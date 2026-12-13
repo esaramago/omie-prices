@@ -35,7 +35,7 @@ app.use(
   })
 );
 
-app.use(express.json({ limit: '10kb' }));
+app.use(express.json({ limit: '10kb', inflate: false }));
 
 // Restricted CORS - allowed origins only
 const corsOptions = {
